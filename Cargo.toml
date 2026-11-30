@@ -29,7 +29,7 @@ clippy.missing_const_for_fn = "warn"
 
 [workspace.dependencies]
 # Crypto (RustCrypto)
-aes = "0.8.4"
+aes = "0.9.4"
 des = "0.8.1"
 p256 = "0.14.0"
 
